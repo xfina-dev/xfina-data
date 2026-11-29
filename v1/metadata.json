@@ -1,7 +1,7 @@
 {
   "generated_by": "xfina-data 0.1.0",
   "raw_base_url": "https://raw.data.xfina.dev",
-  "raw_bytes": 589851782,
+  "raw_bytes": 589859857,
   "raw_budget_bytes": 10000000000,
   "datasets": [
     {
@@ -94,8 +94,8 @@
       "sha256": "48bf94cc75bbff6c5af393bb9e4884741eb5ff067d7d5fa768adbfd3b0c022f4",
       "updated_at": "2026-11-26T19:45:03Z",
       "manifest": "v1/manifests/bis-usd-inr.csv",
-      "raw_files": 47,
-      "raw_bytes": 2196674
+      "raw_files": 48,
+      "raw_bytes": 2202298
     },
     {
       "id": "in-cpi-imf",
@@ -150,8 +150,8 @@
       "sha256": "8a3360f5e04dd5edd721c0f5b8fc39ab651f28df2f10802ef1d3e9bef64012fe",
       "updated_at": "2026-10-22T15:29:14Z",
       "manifest": "v1/manifests/bis-policy-rate-in.csv",
-      "raw_files": 4,
-      "raw_bytes": 351295
+      "raw_files": 5,
+      "raw_bytes": 352538
     },
     {
       "id": "bis-policy-rate-us",
@@ -178,8 +178,8 @@
       "sha256": "0b06b8fe3ff385d9c2b6e21b0175c8188038fb2f547f7e93b090cbf08434658c",
       "updated_at": "2026-11-05T18:11:17Z",
       "manifest": "v1/manifests/bis-policy-rate-us.csv",
-      "raw_files": 4,
-      "raw_bytes": 230377
+      "raw_files": 5,
+      "raw_bytes": 231585
     }
   ]
 }

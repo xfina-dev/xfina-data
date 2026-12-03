@@ -1,7 +1,7 @@
 {
   "generated_by": "xfina-data 0.1.0",
   "raw_base_url": "https://raw.data.xfina.dev",
-  "raw_bytes": 590355731,
+  "raw_bytes": 590604691,
   "raw_budget_bytes": 10000000000,
   "datasets": [
     {
@@ -23,14 +23,14 @@
         ],
         "currency": "USD"
       },
-      "rows": 1635,
+      "rows": 1636,
       "first": "2020-01-06",
-      "last": "2026-12-02",
-      "sha256": "af0f2a181002aed77b71dac26b407e1c82aff30ac2e637c7eb820517fe1eb5a6",
-      "updated_at": "2026-12-02T08:10:21Z",
+      "last": "2026-12-03",
+      "sha256": "b3baec71a592267a352c40dca6e5fd2af0ef097dbed23b7f52646ed35b37b771",
+      "updated_at": "2026-12-03T12:47:18Z",
       "manifest": "v1/manifests/sbi-forex-card-usd.csv",
-      "raw_files": 1690,
-      "raw_bytes": 587355390,
+      "raw_files": 1691,
+      "raw_bytes": 587596833,
       "unreadable": [
         {
           "sha256": "d1acc012fa7fed5796c81c415946f5e3caf79bd57b62fcba5c413b0034158098",
@@ -88,14 +88,14 @@
         "start": "1973-01-01",
         "refetch_days": 60
       },
-      "rows": 13650,
+      "rows": 13655,
       "first": "1973-01-02",
-      "last": "2026-11-24",
-      "sha256": "48bf94cc75bbff6c5af393bb9e4884741eb5ff067d7d5fa768adbfd3b0c022f4",
-      "updated_at": "2026-11-26T19:45:03Z",
+      "last": "2026-12-01",
+      "sha256": "f4e0ee29ff3f061c0b909979566b600d79544ffcb8e19424de22a9fa0b8e8e5a",
+      "updated_at": "2026-12-03T12:47:18Z",
       "manifest": "v1/manifests/bis-usd-inr.csv",
-      "raw_files": 50,
-      "raw_bytes": 2213123
+      "raw_files": 51,
+      "raw_bytes": 2219170
     },
     {
       "id": "in-cpi-imf",
@@ -172,14 +172,14 @@
         "start": "1954-07",
         "refetch_days": 180
       },
-      "rows": 868,
+      "rows": 869,
       "first": "1954-07",
-      "last": "2026-10",
-      "sha256": "0b06b8fe3ff385d9c2b6e21b0175c8188038fb2f547f7e93b090cbf08434658c",
-      "updated_at": "2026-11-05T18:11:17Z",
+      "last": "2026-11",
+      "sha256": "1b255cd0951ba86edd428c1aa5d84f7d5b8b7335347dfb12835b0be2a5a68b16",
+      "updated_at": "2026-12-03T12:47:18Z",
       "manifest": "v1/manifests/bis-policy-rate-us.csv",
-      "raw_files": 5,
-      "raw_bytes": 231585
+      "raw_files": 6,
+      "raw_bytes": 233055
     }
   ]
 }

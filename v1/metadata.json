@@ -1,7 +1,7 @@
 {
   "generated_by": "xfina-data 0.1.0",
   "raw_base_url": "https://raw.data.xfina.dev",
-  "raw_bytes": 591104876,
+  "raw_bytes": 591351784,
   "raw_budget_bytes": 10000000000,
   "datasets": [
     {
@@ -23,14 +23,14 @@
         ],
         "currency": "USD"
       },
-      "rows": 1638,
+      "rows": 1639,
       "first": "2020-01-06",
-      "last": "2026-12-05",
-      "sha256": "bbad92b5fa1f53c06b3c2c1f81c1f11d294fa8fbcb7f4365244abfdf55c342a0",
-      "updated_at": "2026-12-05T18:52:08Z",
+      "last": "2026-12-07",
+      "sha256": "1692307698da8d5cdc9a0c309af91ae42c19365a43ecd9b3049b0041d6dc0169",
+      "updated_at": "2026-12-07T23:56:57Z",
       "manifest": "v1/manifests/sbi-forex-card-usd.csv",
-      "raw_files": 1693,
-      "raw_bytes": 588079723,
+      "raw_files": 1694,
+      "raw_bytes": 588321147,
       "unreadable": [
         {
           "sha256": "d1acc012fa7fed5796c81c415946f5e3caf79bd57b62fcba5c413b0034158098",
@@ -94,8 +94,8 @@
       "sha256": "f4e0ee29ff3f061c0b909979566b600d79544ffcb8e19424de22a9fa0b8e8e5a",
       "updated_at": "2026-12-03T12:47:18Z",
       "manifest": "v1/manifests/bis-usd-inr.csv",
-      "raw_files": 54,
-      "raw_bytes": 2236465
+      "raw_files": 55,
+      "raw_bytes": 2241949
     },
     {
       "id": "in-cpi-imf",

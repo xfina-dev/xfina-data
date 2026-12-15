@@ -1,7 +1,7 @@
 {
   "generated_by": "xfina-data 0.1.0",
   "raw_base_url": "https://raw.data.xfina.dev",
-  "raw_bytes": 592346213,
+  "raw_bytes": 592596411,
   "raw_budget_bytes": 10000000000,
   "datasets": [
     {
@@ -23,14 +23,14 @@
         ],
         "currency": "USD"
       },
-      "rows": 1643,
+      "rows": 1644,
       "first": "2020-01-06",
-      "last": "2026-12-11",
-      "sha256": "3c03652ce0c93e3b8bc0c9349ec93a910dec1e587d32d4d0a28c942d2ac0247b",
-      "updated_at": "2026-12-12T03:36:24Z",
+      "last": "2026-12-15",
+      "sha256": "56423d1e9b444d47d3ed136e621e1da6f8a137c1a3540a9eccd0db9261e72d79",
+      "updated_at": "2026-12-15T07:52:10Z",
       "manifest": "v1/manifests/sbi-forex-card-usd.csv",
-      "raw_files": 1698,
-      "raw_bytes": 589286891,
+      "raw_files": 1699,
+      "raw_bytes": 589528337,
       "unreadable": [
         {
           "sha256": "d1acc012fa7fed5796c81c415946f5e3caf79bd57b62fcba5c413b0034158098",
@@ -60,14 +60,14 @@
         "sector_code": 3,
         "division_code": "00"
       },
-      "rows": 166,
+      "rows": 167,
       "first": "2013-01",
-      "last": "2026-10",
-      "sha256": "3a48ea4ece4c1f45d17d1e8d82b62cb9958fdec8d35ee7373900e5dad53d52ca",
-      "updated_at": "2026-11-12T18:32:39Z",
+      "last": "2026-11",
+      "sha256": "90a8092145589a738b78b15ee4b565f6c853196ebf07db5a02e9f4c98bb16788",
+      "updated_at": "2026-12-15T07:52:10Z",
       "manifest": "v1/manifests/in-cpi.csv",
-      "raw_files": 16,
-      "raw_bytes": 49001
+      "raw_files": 17,
+      "raw_bytes": 51988
     },
     {
       "id": "bis-usd-inr",
@@ -88,14 +88,14 @@
         "start": "1973-01-01",
         "refetch_days": 60
       },
-      "rows": 13660,
+      "rows": 13662,
       "first": "1973-01-02",
-      "last": "2026-12-08",
-      "sha256": "2a63d6be1176415c4365bd868c6bb19b18b8a744c0ddc44b8c28bd6b608bae97",
-      "updated_at": "2026-12-11T03:43:10Z",
+      "last": "2026-12-10",
+      "sha256": "2d3287190a41754cfbf599628d70df23f1564320d2a3383cee8fb8fb82ad9f47",
+      "updated_at": "2026-12-15T07:52:10Z",
       "manifest": "v1/manifests/bis-usd-inr.csv",
-      "raw_files": 60,
-      "raw_bytes": 2270634
+      "raw_files": 61,
+      "raw_bytes": 2276399
     },
     {
       "id": "in-cpi-imf",

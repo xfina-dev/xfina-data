@@ -1,7 +1,7 @@
 {
   "generated_by": "xfina-data 0.1.0",
   "raw_base_url": "https://raw.data.xfina.dev",
-  "raw_bytes": 592596411,
+  "raw_bytes": 592602035,
   "raw_budget_bytes": 10000000000,
   "datasets": [
     {
@@ -94,8 +94,8 @@
       "sha256": "2d3287190a41754cfbf599628d70df23f1564320d2a3383cee8fb8fb82ad9f47",
       "updated_at": "2026-12-15T07:52:10Z",
       "manifest": "v1/manifests/bis-usd-inr.csv",
-      "raw_files": 61,
-      "raw_bytes": 2276399
+      "raw_files": 62,
+      "raw_bytes": 2282023
     },
     {
       "id": "in-cpi-imf",

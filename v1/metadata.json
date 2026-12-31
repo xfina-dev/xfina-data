@@ -1,7 +1,7 @@
 {
   "generated_by": "xfina-data 0.1.0",
   "raw_base_url": "https://raw.data.xfina.dev",
-  "raw_bytes": 595047813,
+  "raw_bytes": 595289249,
   "raw_budget_bytes": 10000000000,
   "datasets": [
     {
@@ -23,14 +23,14 @@
         ],
         "currency": "USD"
       },
-      "rows": 1654,
+      "rows": 1655,
       "first": "2020-01-06",
-      "last": "2026-12-30",
-      "sha256": "c4854b6476a3b18ba6360635165e790d67a8e500ec9c001231ab9b843abc6ac6",
-      "updated_at": "2026-12-30T22:29:08Z",
+      "last": "2026-12-31",
+      "sha256": "76d8742432c3d8417d4ed54f45d589b67363d0378ac9e69c73c1d304d627964f",
+      "updated_at": "2026-12-31T18:01:59Z",
       "manifest": "v1/manifests/sbi-forex-card-usd.csv",
-      "raw_files": 1709,
-      "raw_bytes": 591942799,
+      "raw_files": 1710,
+      "raw_bytes": 592184235,
       "unreadable": [
         {
           "sha256": "d1acc012fa7fed5796c81c415946f5e3caf79bd57b62fcba5c413b0034158098",

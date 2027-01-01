@@ -1,7 +1,7 @@
 {
   "generated_by": "xfina-data 0.1.0",
   "raw_base_url": "https://raw.data.xfina.dev",
-  "raw_bytes": 595289249,
+  "raw_bytes": 595533078,
   "raw_budget_bytes": 10000000000,
   "datasets": [
     {
@@ -23,14 +23,14 @@
         ],
         "currency": "USD"
       },
-      "rows": 1655,
+      "rows": 1656,
       "first": "2020-01-06",
-      "last": "2026-12-31",
-      "sha256": "76d8742432c3d8417d4ed54f45d589b67363d0378ac9e69c73c1d304d627964f",
-      "updated_at": "2026-12-31T18:01:59Z",
+      "last": "2027-01-01",
+      "sha256": "b5672e55f273715dcafccd58234c4720715c5b8e1de0e0c9e69a63df93b288d2",
+      "updated_at": "2027-01-01T18:27:15Z",
       "manifest": "v1/manifests/sbi-forex-card-usd.csv",
-      "raw_files": 1710,
-      "raw_bytes": 592184235,
+      "raw_files": 1711,
+      "raw_bytes": 592425676,
       "unreadable": [
         {
           "sha256": "d1acc012fa7fed5796c81c415946f5e3caf79bd57b62fcba5c413b0034158098",
@@ -122,8 +122,8 @@
       "sha256": "16b48ee9d55437f0a9cc441d7a5049ed7acb7ed3568266f4a2873a779bbaa9f1",
       "updated_at": "2026-12-23T17:29:23Z",
       "manifest": "v1/manifests/in-cpi-imf.csv",
-      "raw_files": 6,
-      "raw_bytes": 156585
+      "raw_files": 7,
+      "raw_bytes": 158973
     },
     {
       "id": "bis-policy-rate-in",
